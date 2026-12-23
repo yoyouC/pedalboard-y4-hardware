@@ -1,6 +1,6 @@
 # Y4 · MYGO Pedalboard 硬件
 
-60 × 75 mm 自制效果器 PCB。配 ESP32-A1S-ES8388 模组、ST7789 竖屏、SW1 / SW2 双键和 CH340C。对应固件仓 esp32-a1s-guitar-pedalboard 的 boards/y4 分支，构建目标 build-y4-v3。请从项目发布页取得相同版次的配套固件。
+60 × 75 mm 自制效果器 PCB。配 ESP32-A1S-ES8388 模组、ST7789 竖屏、SW1 / SW2 双键和 CH340C。对应固件仓 esp32-a1s-guitar-pedalboard 的 boards/y4 分支，构建目标 build-y4-v3。请参考 [Y4 板型指南](https://github.com/yoyouC/esp32-a1s-guitar-pedalboard/blob/boards/y4/docs/boards/y4.md) 和 [项目主页](https://github.com/yoyouC/esp32-a1s-guitar-pedalboard) 选择相同版次的配套源码。
 
 | 文件 | 用途 |
 |---|---|
